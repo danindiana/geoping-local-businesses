@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+geoping_scan_*.csv
+geoping_scan_*.md
